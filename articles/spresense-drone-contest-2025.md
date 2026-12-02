@@ -6,9 +6,9 @@ topics: ["spresense", "drone", "edgeai", "ble", "組み込み"]
 published: true
 ---
 
-近藤悠太です。2025 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEでインフラ点検向けのエッジAIドローン」が、クレイン電子 BLEアドオンボード特別賞をいただきました。作品の解説は Elchika に書いています。
+近藤悠太です。2025 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEでインフラ点検向けのエッジAIドローン」が、クレイン電子 BLEアドオンボード特別賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。
 
-https://elchika.com/article/663a49cf-c895-44d7-a989-6e45e7d92056/
+https://protopedia.net/prototype/10823
 
 この記事では、コンテストに出した時点の構成と、その後に作り直した点を書きます。
 
@@ -55,4 +55,4 @@ https://elchika.com/article/663a49cf-c895-44d7-a989-6e45e7d92056/
 - 証跡ストアの試験：https://zenn.dev/kd_yuta/articles/droneinspector-evidence-store
 - 6 つの層の入れ替え：https://zenn.dev/kd_yuta/articles/droneinspector-six-layers
 - リポジトリ：https://github.com/YUTAKONDO1205/DroneInspector
-- 受賞作品の一覧：https://elchika.com/promotion/spresense2025/winner/
+- 受賞作品の一覧（Internet Archive の保存版）：https://web.archive.org/web/20260811014330/https://elchika.com/promotion/spresense2025/winner/

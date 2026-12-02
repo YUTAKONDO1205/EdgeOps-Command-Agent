@@ -80,11 +80,11 @@ LoRa 通信と AI を組み合わせて、設備の振動を遠隔から監視�
 
 ### SPRESENSE 活用コンテスト（2024 年、2025 年）
 
-- 2025 年 クレイン電子 BLEアドオンボード特別賞：[SPRESENSEでインフラ点検向けのエッジAIドローン](https://elchika.com/article/663a49cf-c895-44d7-a989-6e45e7d92056/)
-- 2024 年 クレスコ ELTRESアドオンボード優秀賞：[SPRESENSEとELTRES通信でCO2濃度をマッピング](https://elchika.com/article/504f286c-413b-47d3-89f9-38920ca5e5c7/)
-- 2024 年 LoRa活用アイデア賞、JBAT Qanat Universe賞：[SPRESENSEと振動解析による設備保全の最前線](https://elchika.com/article/ac986cc9-5c24-4778-952d-a3ec8dca25d0/)
+- 2025 年 クレイン電子 BLEアドオンボード特別賞：[SPRESENSEでインフラ点検向けのエッジAIドローン](https://protopedia.net/prototype/10823)
+- 2024 年 クレスコ ELTRESアドオンボード優秀賞：[SPRESENSEとELTRES通信でCO2濃度をマッピング](https://protopedia.net/prototype/10826)
+- 2024 年 LoRa活用アイデア賞、JBAT Qanat Universe賞：[SPRESENSEと振動解析による設備保全の最前線](https://protopedia.net/prototype/10825)
 
-受賞作品の一覧は、[2025 年](https://elchika.com/promotion/spresense2025/winner/)と[2024 年](https://elchika.com/promotion/spresense2024/winner/)の発表ページにあります。Elchika ではユーザー名 kd_yuta で投稿しています。作品の記事と、コンテストの後に作り直した内容は、次の記事に書きました。
+受賞作品の一覧は、[2025 年](https://web.archive.org/web/20260811014330/https://elchika.com/promotion/spresense2025/winner/)と[2024 年](https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/)の発表ページにあります。Elchika は 2026 年 12 月 28 日に閉鎖されるため、リンク先は Internet Archive の保存版です。作品の記事は、閉鎖に合わせて ProtoPedia（ユーザー名 kd_yuta）に移しました。作品の記事と、コンテストの後に作り直した内容は、次の記事に書きました。
 
 - 振動の監視の作品（2024 年）：https://zenn.dev/kd_yuta/articles/spresense-lora-vibration-2024
 - 点検ドローンの作り直し：https://zenn.dev/kd_yuta/articles/spresense-drone-contest-2025

@@ -6,9 +6,9 @@ topics: ["spresense", "iot", "arduino", "matlab", "lpwa"]
 published: true
 ---
 
-近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書いています。
+近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。
 
-https://elchika.com/article/504f286c-413b-47d3-89f9-38920ca5e5c7/
+https://protopedia.net/prototype/10826
 
 その後、2026 年にこの作品をリポジトリとして作り直しました。この記事では、作り直した版の実装のうち、1 台の SPRESENSE で CO2 濃度と位置情報を交互に送る部分を説明します。コンテストに出した時点の実装とは、細部が違います。
 
@@ -72,4 +72,4 @@ MATLAB からは、CLIP Viewer Lite の API でトークンを取り、デバイ
 1 台の SPRESENSE で CO2 濃度と位置を扱うときの制約は、計算よりも、通信の資源と 1 回に送れる 16 バイトの側にありました。そのため、センサの接続を PWM に替え、ペイロードを種類で分けて交互に送り、組にし直す処理を受信側に置きました。
 
 - リポジトリ：https://github.com/YUTAKONDO1205/Eltres_CO2_Mapping
-- 受賞作品の一覧：https://elchika.com/promotion/spresense2024/winner/
+- 受賞作品の一覧（Internet Archive の保存版）：https://web.archive.org/web/20260812142123/https://elchika.com/promotion/spresense2024/winner/
